@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    name: Build & Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Build solution (Release)
+        run: dotnet build -c Release LanVaultDrop.sln
+
+      - name: Run automated test suite
+        run: dotnet run -c Release --no-build --project tests/LanVaultDrop.Tests/LanVaultDrop.Tests.csproj
+
+      - name: CLI smoke check
+        run: |
+          dotnet run -c Release --no-build --project src/LanVaultDrop/LanVaultDrop.csproj -- --version
+          dotnet run -c Release --no-build --project src/LanVaultDrop/LanVaultDrop.csproj -- qr "http://192.168.1.10:8765/d/ci-check"
