@@ -1,0 +1,21 @@
+# .NET build artifacts
+bin/
+obj/
+build-pub/
+release-artifacts/
+*.user
+*.suo
+*.cache
+*.log
+TestResults/
+coverage/
+
+# Local receive default folder
+downloads/
+
+# IDEs & OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

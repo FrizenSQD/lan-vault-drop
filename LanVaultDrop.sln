@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanVaultDrop", "src\LanVaultDrop\LanVaultDrop.csproj", "{B4C5623A-1D3A-4E4A-8E5D-9A7C3A12E101}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanVaultDrop.Tests", "tests\LanVaultDrop.Tests\LanVaultDrop.Tests.csproj", "{D7E8941F-6B2C-4F1D-9C4A-3B8E7F54D202}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4C5623A-1D3A-4E4A-8E5D-9A7C3A12E101}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C5623A-1D3A-4E4A-8E5D-9A7C3A12E101}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C5623A-1D3A-4E4A-8E5D-9A7C3A12E101}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C5623A-1D3A-4E4A-8E5D-9A7C3A12E101}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7E8941F-6B2C-4F1D-9C4A-3B8E7F54D202}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7E8941F-6B2C-4F1D-9C4A-3B8E7F54D202}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7E8941F-6B2C-4F1D-9C4A-3B8E7F54D202}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7E8941F-6B2C-4F1D-9C4A-3B8E7F54D202}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
