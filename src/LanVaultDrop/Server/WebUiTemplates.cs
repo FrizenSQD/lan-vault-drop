@@ -389,6 +389,11 @@ internal static class WebUiTemplates
                         </div>
                     </div>
 
+                    <div class="alert show warn" style="margin-bottom:14px;">
+                        <strong>Storage:</strong> encrypted with AES-256-GCM.<br/>
+                        <strong>Transport:</strong> local HTTP without TLS (trusted LAN only).
+                    </div>
+
                     <form id="unlockForm" autocomplete="off">
                         <label class="field-label" for="pinInput">Vault PIN</label>
                         <input id="pinInput" class="pin-input mono" type="password" inputmode="numeric" placeholder="••••••" maxlength="32" required autofocus />
@@ -617,6 +622,11 @@ internal static class WebUiTemplates
                     </div>
 
                     <form id="uploadForm" autocomplete="off">
+                        <div class="alert show warn" style="margin-bottom:14px;">
+                            <strong>Storage:</strong> encrypted with AES-256-GCM.<br/>
+                            <strong>Transport:</strong> local HTTP without TLS (trusted LAN only).
+                        </div>
+
                         <label class="field-label" for="pinInput">Vault PIN</label>
                         <input id="pinInput" class="pin-input mono" type="password" inputmode="numeric" placeholder="••••••" maxlength="32" required />
 
@@ -629,8 +639,8 @@ internal static class WebUiTemplates
                         </div>
 
                         <div id="noteSection" style="margin-top:16px;display:none;">
-                            <label class="field-label" for="noteInput">Clipboard Text / Secret Note</label>
-                            <textarea id="noteInput" class="note-content" placeholder="Paste links, tokens, Wi-Fi passwords, or notes..."></textarea>
+                            <label class="field-label" for="noteInput">Clipboard Text / Note</label>
+                            <textarea id="noteInput" class="note-content" placeholder="Paste links, snippets, or notes..."></textarea>
                         </div>
 
                         <div id="progressTrack" class="progress-track">

@@ -385,6 +385,8 @@ public sealed class CliRunner
         _out.WriteLine("╚════════════════════════════════════════════════════════════╝");
         _out.WriteLine($"  Open on phone : {server.ShareUrl}");
         _out.WriteLine($"  Vault PIN     : {pin}");
+        _out.WriteLine($"  Storage       : Encrypted with AES-256-GCM");
+        _out.WriteLine($"  Transport     : Local HTTP without TLS (trusted LAN only)");
         _out.WriteLine($"  Payload       : {meta.FileName} ({WebUiTemplates.FormatBytes(meta.OriginalSizeBytes)})");
         _out.WriteLine($"  SHA-256       : {meta.Sha256Hex}");
         _out.WriteLine($"  Policy        : {policy}");

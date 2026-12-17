@@ -6,13 +6,13 @@
 [![CI](https://github.com/FrizenSQD/lan-vault-drop/actions/workflows/ci.yml/badge.svg)](https://github.com/FrizenSQD/lan-vault-drop/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**LAN Vault Drop** is a zero-dependency, encrypted local Wi-Fi AirDrop alternative built on **.NET 11**. Share files, photos, API tokens, and clipboard notes directly between your PC and any phone on the same Wi-Fi network — sealed with **AES-256-GCM**, unlocked by a **6-digit PIN**, scanned via an **embedded QR code**, and automatically destroyed with **burn-after-read** semantics.
+**LAN Vault Drop** is a zero-dependency local Wi-Fi AirDrop alternative built on **.NET 11**. Share files, photos, and clipboard notes directly between your PC and any phone on a trusted local Wi-Fi network — **storage** is sealed with **AES-256-GCM** (unlocked by a **6-digit PIN** with **burn-after-read** semantics), while **transport** uses **local HTTP without TLS (trusted LAN only)** via an **embedded QR code**.
 
 ---
 
 ## Why LAN Vault Drop in 2026?
 
-Moving a quick SSH key, `.env` snippet, 2FA backup code, or photo between a Windows/Linux workstation and an Android/iOS phone still pushes most people into ugly compromises: pasting secrets into Telegram Saved Messages, emailing attachments to themselves, or uploading to third-party cloud drop sites. Meanwhile, AirDrop stays locked inside Apple's walled garden.
+Moving a quick file, photo, link, or clipboard note between a Windows/Linux workstation and an Android/iOS phone still pushes most people into ugly compromises: emailing attachments to themselves or uploading to third-party cloud drop sites. Meanwhile, AirDrop stays locked inside Apple's walled garden. *(Note: payloads are encrypted at rest with AES-256-GCM, but the built-in Kestrel server uses plain local HTTP without TLS — use only on trusted LANs and avoid sending sensitive credentials over untrusted networks.)*
 
 **LAN Vault Drop** solves this cleanly:
 - **Zero cloud, zero accounts, zero mobile apps to install** — any phone browser on your Wi-Fi works immediately.
